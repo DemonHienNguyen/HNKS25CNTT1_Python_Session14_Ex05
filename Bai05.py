@@ -207,8 +207,8 @@ def grade_assignment(records):
         print("="*74)
         while True:
             point_wanna_end = int(input("Vui lòng nhập điểm gốc đạt được: "))
-            if(point_wanna_end < 0 or point_wanna_end > 100 ):
-                print("Hệ số điểm chỉ được thuộc từ [0 - 100] !")
+            if(point_wanna_end < 0 ):
+                print("Hệ số điểm chỉ được dương !")
                 continue 
             break 
         up_point = int(point_wanna_end * records[result_index]["multiplier"])
